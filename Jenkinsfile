@@ -20,7 +20,7 @@ pipeline {
 
         stage('Run Appium TestNG Suite') {
             steps {
-                bat 'mvn clean test -Dsurefire.suiteXmlFiles=testng.xml'
+                bat 'mvn clean test "-Dtest=%TEST_CLASS%"'
             }
         }
     }
