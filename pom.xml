@@ -75,12 +75,6 @@
             <version>2.22.0</version>
         </dependency>
 
-        <!-- Existing Testingpw project dependency -->
-        <dependency>
-            <groupId>Testingpw</groupId>
-            <artifactId>Testingpw</artifactId>
-            <version>0.0.1-SNAPSHOT</version>
-        </dependency>
 
     </dependencies>
 
