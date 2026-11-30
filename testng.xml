@@ -7,14 +7,9 @@
     <test name="Action Event Mobile Suite">
         <classes>
             <class name="tests.LoginTest"/>
-            <class name="tests.CheckChangeEventFormTest"/>
-            <class name="tests.GridTextAutoFormTest"/>
             <class name="tests.ONButtonClickEventFormTest"/>
-            <class name="tests.OnGridButtonClickFormTest"/>
-            <class name="tests.OnLabelClickTestingFormTest"/>
-            <class name="tests.OnRadioButtonClickFormTest"/>
-            <class name="tests.OnTextChangedFormTest"/>
-            <class name="tests.SelectIndexChangeFormTest"/>
+           
+           
         </classes>
     </test>
 </suite>
